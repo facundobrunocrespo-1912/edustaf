@@ -1,0 +1,9 @@
+# EduStaff
+
+> Aplicación de Recursos Humanos para colegios: gestión de docentes, carga horaria y legajos del personal en una sola plataforma moderna.
+
+EduStaff centraliza la administración del equipo docente de una institución educativa. Permite al equipo de gestión llevar legajos del personal, diseñar la grilla horaria por curso y materia, y detectar conflictos de asignación en tiempo real.
+
+## Pages
+
+- [Inicio](/): Landing con funciones, cómo funciona y beneficios de EduStaff.

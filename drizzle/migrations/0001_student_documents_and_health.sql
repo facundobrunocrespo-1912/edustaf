@@ -1,0 +1,1 @@
+ALTER TABLE public.students ADD COLUMN documentos jsonb NOT NULL DEFAULT '[]'::jsonb, ADD COLUMN salud text NOT NULL DEFAULT '';
